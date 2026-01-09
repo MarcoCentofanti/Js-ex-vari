@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="/style.css">
+  <title>Document</title>
+</head>
+<body>
+  <main>
+    <p class="container mt-4">Crea una pagina che permetta di inserire due numeri all’utente e, tramite dei pulsanti dedicati, calcolare e mostrare nella pagina: la somma, la differenza, la moltiplicazione e la divisione. Ogni operazione deve essere eseguita solo quando l’utente clicca sul relativo pulsante ed entrambi i numeri sono stati inseriti.</p>
+    <div class="container">
+      <div class="mb-3 row">
+        <div class="col-6">
+          <label for="firstNumber" class="form-label">First Number</label>
+          <input type="number" class="form-control" id="firstNumber" placeholder="">
+        </div>
+        <div class="col-6">
+        <label for="secondNumber" class="form-label">Second Number</label>
+          <input type="number" class="form-control" id="secondNumber" placeholder="">
+        </div>
+      </div>
+      <section id="result" class="container p-0 ">
+        <div class="row mb-4">
+          <div  class="col-3  text-center d-flex flex-column align-items-center">
+            <p >Somma</p>
+            <p id="somma" class="box border"></p>
+          </div>
+          <div   class="col-3  text-center d-flex flex-column align-items-center">
+            <p>Differenza</p>
+            <p id="differenza" class="box border"></p>
+          </div>
+          <div  class="col-3  text-center d-flex flex-column align-items-center">
+            <p>Moltiplicazione</p>
+            <p id="moltiplicazione" class="box border"></p>
+          </div>
+          <div  class="col-3  text-center d-flex flex-column align-items-center">
+            <p>Divisione</p>
+            <p id="divisione" class="box border"></p>
+          </div>
+        </div>
+        <section class="d-flex justify-content-around">
+          <button id="buttonCalc" class="btn btn-outline-secondary">Calcola</button>
+        </section>
+        <hr class="">
+      </section>
+    </div>
+    <section class="secondoEsercizio container">
+      <div>
+        <p>Crea un convertitore di testo: l'utente inserisce una frase e può trasformarla in MAIUSCOLO, minuscolo, Iniziali Maiuscole, o invertire l'ordine delle parole.</p>
+      </div>
+      <div class="mb-3 row ">
+          <div class="col-12 row mb-4">
+            <label for="textToEdit" class="form-label">Testo da modificare</label>
+            <input type="text" class="form-control" id="textToEdit" placeholder="ciao">
+          </div>
+          <div class="d-flex justify-content-around row mb-4">
+            <button id="buttonMaiusc" class="btn btn-outline-secondary col-3">MAIUSCOLO</button>
+            <button id="buttonMinusc" class="btn btn-outline-secondary col-3">minuscolo</button>
+            <button id="buttonCamel" class="btn btn-outline-secondary col-3">Camel Case</button>
+            <button id="buttonInvert" class="btn btn-outline-secondary col-3">Invertito</button>
+          </div>
+          <div class="row mb-4 p-0">
+            <div  class=" d-flex flex-column ">
+              <p class="ps-3 ">Testo modificato</p>
+              <p id="textEdited" class="box2 border col-12"></p>
+            </div>
+          </div>
+      </div>
+
+    </section>
+  </main>
+  
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script src="/script.js"></script>
+  
+</body>
+</html>
