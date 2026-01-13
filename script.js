@@ -91,4 +91,15 @@ function capitolFrase(frase) {
   } return fraseModificata
 }
 
-//  tutto camleCase
+//  tutto invertito
+
+buttonInvertEl.addEventListener("click", (e) => {
+  e.preventDefault();
+
+  let fraseDaInverite = textEditedEl.textContent
+  let fraseInvertita = ""
+  for (i = fraseDaInverite.length - 1; i >= 0; i-- ){
+    fraseInvertita += fraseDaInverite[i]
+    textEditedEl.textContent = fraseInvertita
+  }
+})
